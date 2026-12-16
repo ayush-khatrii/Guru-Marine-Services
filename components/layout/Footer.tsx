@@ -49,20 +49,14 @@ export default function Footer() {
               Providing top-tier ship chandling, repairs, and supply services across all major and minor ports in India.
             </p>
             <div className="mt-6 flex flex-col gap-3">
-              <a
-                href="mailto:info@gurumarineservices.com"
+              <span
                 className="flex items-center gap-2.5 text-sm text-slate-400 transition-colors hover:text-[#4a9eff]"
               >
                 <Mail className="size-4 text-[#4a9eff]" />
-                info@gurumarineservices.com
-              </a>
-              <a
-                href="mailto:suppliers@gurumarineservices.com"
-                className="flex items-center gap-2.5 text-sm text-slate-400 transition-colors hover:text-[#4a9eff]"
-              >
-                <Mail className="size-4 text-[#4a9eff]" />
-                suppliers@gurumarineservices.com
-              </a>
+                info@gurumarineservices.com <br/>
+                suppliers@gurumarineservices.com  
+              </span>
+   
               <div className="flex items-start gap-2.5 text-sm text-slate-400">
                 <Phone className="size-4 mt-0.5 text-[#4a9eff]" />
                 <div className="flex flex-col gap-1">
